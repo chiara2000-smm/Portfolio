@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sublimenta – Skincare Naturale</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+    body { color: #222; background-color: #fefcf7; }
+    a { text-decoration: none; color: inherit; }
+    img {
+	width: 300px;
+	height: auto;
+	border-radius: 10px;
+	box-shadow: 0px 10px 20px rgba(0, 54, 16, 0.5);
+	margin-bottom: 20px;
+	}
+    img:hover{
+	transform: scale(1.1);
+	}
+    /* Hero Section */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      background: url('https://via.placeholder.com/1600x900') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-color: rgba(250,250,245,0.6);
+    }
+    .hero-content {
+      position: relative;
+      text-align: center;
+      max-width: 800px;
+      padding: 20px;
+    }
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #225522; /* verde salvia */
+      margin-bottom: 15px;
+    }
+    .hero-content p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+    }
+    .hero-content a.button {
+      display: inline-block;
+      background-color: #225522;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background-color 0.3s;
+    }
+    .hero-content a.button:hover {
+      background-color: #1a421a;
+    }
+
+    /* Info Section */
+    .info {
+      padding: 60px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .info h2 {
+      font-size: 2rem;
+      color: #225522;
+      margin-bottom: 20px;
+    }
+    .info p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+    .info a.website-link {
+      display: inline-block;
+      margin-bottom: 40px;
+      font-weight: 600;
+      color: #225522;
+      border-bottom: 2px solid #225522;
+      transition: color 0.3s, border-color 0.3s;
+    }
+    .info a.website-link:hover {
+      color: #1a421a;
+      border-color: #1a421a;
+    }
+
+    /* Newsletter */
+    .newsletter {
+      background-color: #f4f5f0;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .newsletter h3 {
+      font-size: 1.8rem;
+      color: #225522;
+      margin-bottom: 20px;
+    }
+    .newsletter form input[type="email"] {
+      padding: 12px;
+      width: 300px;
+      max-width: 90%;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-right: 10px;
+      font-size: 1rem;
+    }
+    .newsletter form input[type="submit"] {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      background-color: #225522;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .newsletter form input[type="submit"]:hover {
+      background-color: #1a421a;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 25px 20px;
+      font-size: 0.9rem;
+      color: #555;
+      background-color: #fefcf7;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Sublimenta</h1>
+      <p>Skincare naturale, sostenibile e di qualità per una pelle radiosa ogni giorno.</p>
+      <a href="#info" class="button">Scopri il prodotto</a>
+    </div>
+  </section>
+
+  <!-- Info Section -->
+  <section class="info" id="info">
+    <h2>La star della nostra skincare</h2>
+    <img src="https://imgur.com/NKkddCX.png" alt="Barattolo di crema idratante">  
+    <p>La Crema Hydra Glow di Sublimenta è studiata per idratare profondamente, migliorare l’elasticità della pelle e donare un incarnato luminoso. Con ingredienti naturali e packaging sostenibile, è la scelta perfetta per chi ama la bellezza consapevole.</p>
+    <a href="https://www.sublimenta.it" target="_blank" class="website-link">Visita il nostro sito web</a>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h3>Iscriviti alla nostra newsletter</h3>
+    <form action="#" method="post">
+      <input type="email" placeholder="Inserisci la tua email" required>
+      <input type="submit" value="Iscriviti">
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    Contatti: info@sublimenta.it | Tel: +39 012 345 6789
+  </footer>
+
+</body>
+</html>
